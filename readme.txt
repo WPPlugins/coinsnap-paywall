@@ -1,10 +1,8 @@
 === Bitcoin Paywall for WordPress content ===
 Contributors: coinsnap
 Tags: Lightning, SATS, bitcoin, Paywall, BTCPay
-Requires at least: 6.2
-Tested up to: 6.7
-Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
+Tested up to: 6.8
 License: GPL2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -187,3 +185,7 @@ Plugin's page on Coinsnap website: https://coinsnap.io/en/
 
 = 1.0.0 :: 2024-07-08 =
 * Initial release. 
+
+= 1.0.1 :: 2025-05-05 =
+* Compatibility with Wordpress 6.8.1 is tested.
+* Updated frontend interface 

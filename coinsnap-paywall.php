@@ -3,13 +3,13 @@
  * Plugin Name:        Bitcoin Paywall for WordPress content
  * Plugin URI:         https://coinsnap.io/coinsnap-bitcoin-paywall/
  * Description:        Offer pay-per-text, -video/audio, -digital goods with a Bitcoin paywall. Buyers get instant access after sending Bitcoin/Sats directly to your wallet!
- * Version:            1.0.0
+ * Version:            1.0.1
  * Author:             Coinsnap
  * Author URI:         https://coinsnap.io/
  * Text Domain:        coinsnap-paywall
  * Domain Path:         /languages
  * Requires PHP:        8.0
- * Tested up to:        6.7
+ * Tested up to:        6.8
  * Requires at least:   6.2
  * License:             GPL2
  * License URI:         https://www.gnu.org/licenses/gpl-2.0.html
@@ -22,7 +22,7 @@ if ( ! defined( 'COINSNAP_PAYWALL_REFERRAL_CODE' ) ) {
 	define( 'COINSNAP_PAYWALL_REFERRAL_CODE', 'D72896' );
 }
 if ( ! defined( 'COINSNAP_PAYWALL_VERSION' ) ) {
-	define( 'COINSNAP_PAYWALL_VERSION', '1.0.0' );
+	define( 'COINSNAP_PAYWALL_VERSION', '1.0.1' );
 }
 if ( ! defined( 'COINSNAP_PAYWALL_PHP_VERSION' ) ) {
 	define( 'COINSNAP_PAYWALL_PHP_VERSION', '8.0' );
@@ -31,17 +31,6 @@ if ( ! defined( 'COINSNAP_PAYWALL_PHP_VERSION' ) ) {
 register_activation_hook( __FILE__, "coinsnap_paywall_activate" );
 register_uninstall_hook( __FILE__, 'coinsnap_paywall_uninstall' );
 add_action( 'admin_init', 'coinsnap_paywall_php_version' );
-
-
-/*
-add_action( 'init', 'start_custom_session', 1 );
-
-function start_custom_session(){
-    if ( session_status() === PHP_SESSION_NONE ) {
-        session_start();
-    }
-}
-*/
 
 function coinsnap_paywall_php_notice() {
 	$versionMessage = sprintf(
